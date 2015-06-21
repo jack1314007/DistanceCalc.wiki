@@ -2,7 +2,7 @@
 ###Pseudo-code
 
 ```
-Function dF(P,Q): real;
+*Function dF* **(P,Q)**: *real*;
 input: polygonal curves P = (u1,...,up) and Q = (v1,...,vq).
 return: δdF (P, Q)
 ca : array [1..p, 1..q] of real;
