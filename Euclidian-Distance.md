@@ -1,1 +1,1 @@
-#Details of Euclidian Distance Implementation
+#Details of Implementation
