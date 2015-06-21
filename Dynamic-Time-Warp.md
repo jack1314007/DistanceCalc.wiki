@@ -1,1 +1,1 @@
-#Details of Dynamic Time Warp Implementation
+#Details of Implementation
