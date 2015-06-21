@@ -1,1 +1,1 @@
-#Details of Manhattan Distance Implementation
+#Details of Implementation
