@@ -1,8 +1,8 @@
 #Details of Implementation
 ###Pseudo-code
 
-
-*Function dF* **(P,Q)**: *real*;
+```text
+Function dF(P,Q): real;
 input: polygonal curves P = (u1,...,up) and Q = (v1,...,vq).
 return: δdF (P, Q)
 ca : array [1..p, 1..q] of real;
@@ -17,4 +17,4 @@ end; /* function c */
 begin
 for i = 1 to p do for j = 1 to q do ca(i,j) := −1.0; return c(p,q);
 end.
-
+```
