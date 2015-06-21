@@ -1,7 +1,7 @@
 #Details of Implementation
 ###Pseudo-code
 
-```text
+```gcode
 Function dF(P,Q): real;
 input: polygonal curves P = (u1,...,up) and Q = (v1,...,vq).
 return: δdF (P, Q)
